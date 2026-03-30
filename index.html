@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TypeScript Mastery — Learn TypeScript from Zero to Hero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav">
+    <div class="nav__container">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-icon">TS</span>
+        <span class="nav__logo-text">Mastery</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="index.html" class="nav__link nav__link--active">Home</a>
+        <a href="pages/lessons-overview.html" class="nav__link">Lessons</a>
+        <a href="pages/playground.html" class="nav__link">Playground</a>
+        <a href="pages/about.html" class="nav__link">About</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="btn-icon" id="themeToggle" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="btn-icon nav__hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg-grid"></div>
+      <div class="hero__container">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Free • Open • Comprehensive
+        </div>
+        <h1 class="hero__title">
+          Master <span class="hero__title-highlight">TypeScript</span><br/>
+          from Zero to Hero
+        </h1>
+        <p class="hero__subtitle">
+          A structured, hands-on course that takes you from your first type annotation
+          to advanced generics, mapped types, and production-ready patterns.
+        </p>
+        <div class="hero__actions">
+          <a href="pages/lessons-overview.html" class="btn btn--primary btn--lg">
+            Start Learning
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="pages/playground.html" class="btn btn--ghost btn--lg">
+            Try Playground
+          </a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-number">20+</span>
+            <span class="hero__stat-label">Lessons</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">3</span>
+            <span class="hero__stat-label">Levels</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">100+</span>
+            <span class="hero__stat-label">Examples</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__code-preview">
+        <div class="code-window">
+          <div class="code-window__header">
+            <span class="code-window__dot code-window__dot--red"></span>
+            <span class="code-window__dot code-window__dot--yellow"></span>
+            <span class="code-window__dot code-window__dot--green"></span>
+            <span class="code-window__filename">intro.ts</span>
+          </div>
+          <pre class="code-window__body"><code id="heroCode"></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY TYPESCRIPT -->
+    <section class="section why">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Why TypeScript?</span>
+          <h2 class="section__title">The language that scales with you</h2>
+          <p class="section__subtitle">TypeScript is the industry standard for building maintainable, large-scale JavaScript applications.</p>
+        </div>
+        <div class="why__grid">
+          <div class="why__card">
+            <div class="why__card-icon">🛡️</div>
+            <h3 class="why__card-title">Catch Bugs Early</h3>
+            <p class="why__card-text">Type errors caught at compile time, not runtime. Ship more reliable code with confidence.</p>
+          </div>
+          <div class="why__card">
+            <div class="why__card-icon">🧠</div>
+            <h3 class="why__card-title">Better Intellisense</h3>
+            <p class="why__card-text">Rich IDE support with autocompletion, refactoring tools, and inline documentation.</p>
+          </div>
+          <div class="why__card">
+            <div class="why__card-icon">📐</div>
+            <h3 class="why__card-title">Self-Documenting Code</h3>
+            <p class="why__card-text">Types serve as living documentation. Understand codebases instantly, even unfamiliar ones.</p>
+          </div>
+          <div class="why__card">
+            <div class="why__card-icon">🚀</div>
+            <h3 class="why__card-title">Industry Standard</h3>
+            <p class="why__card-text">Used by Microsoft, Google, Airbnb, Slack, and virtually every major tech company.</p>
+          </div>
+          <div class="why__card">
+            <div class="why__card-icon">♻️</div>
+            <h3 class="why__card-title">100% JavaScript Compatible</h3>
+            <p class="why__card-text">Any valid JavaScript is valid TypeScript. Migrate gradually at your own pace.</p>
+          </div>
+          <div class="why__card">
+            <div class="why__card-icon">🔧</div>
+            <h3 class="why__card-title">Powerful Tooling</h3>
+            <p class="why__card-text">Advanced generics, utility types, and conditional types for any abstraction you need.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="section roadmap">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Learning Path</span>
+          <h2 class="section__title">Your roadmap to TypeScript mastery</h2>
+          <p class="section__subtitle">Follow a proven progression from first types to production patterns.</p>
+        </div>
+        <div class="roadmap__track">
+
+          <div class="roadmap__level roadmap__level--beginner">
+            <div class="roadmap__level-header">
+              <span class="roadmap__level-badge">01</span>
+              <div>
+                <h3 class="roadmap__level-title">Beginner</h3>
+                <p class="roadmap__level-desc">Foundations & core concepts</p>
+              </div>
+            </div>
+            <ul class="roadmap__topics">
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>What is TypeScript & Why it matters</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Installation & tsconfig setup</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Primitive & complex types</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Functions with types</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Interfaces vs Type aliases</li>
+            </ul>
+            <a href="pages/lessons-overview.html#beginner" class="roadmap__cta">Start here →</a>
+          </div>
+
+          <div class="roadmap__connector">
+            <svg viewBox="0 0 24 60" fill="none"><path d="M12 0 L12 50 M7 45 L12 55 L17 45" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <div class="roadmap__level roadmap__level--intermediate">
+            <div class="roadmap__level-header">
+              <span class="roadmap__level-badge">02</span>
+              <div>
+                <h3 class="roadmap__level-title">Intermediate</h3>
+                <p class="roadmap__level-desc">Power features & patterns</p>
+              </div>
+            </div>
+            <ul class="roadmap__topics">
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Union & Intersection types</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Type narrowing & guards</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Generics (intro to advanced)</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Enums & Type assertions</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Modules & namespaces</li>
+            </ul>
+            <a href="pages/lessons-overview.html#intermediate" class="roadmap__cta">Continue →</a>
+          </div>
+
+          <div class="roadmap__connector">
+            <svg viewBox="0 0 24 60" fill="none"><path d="M12 0 L12 50 M7 45 L12 55 L17 45" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <div class="roadmap__level roadmap__level--advanced">
+            <div class="roadmap__level-header">
+              <span class="roadmap__level-badge">03</span>
+              <div>
+                <h3 class="roadmap__level-title">Advanced</h3>
+                <p class="roadmap__level-desc">Expert-level mastery</p>
+              </div>
+            </div>
+            <ul class="roadmap__topics">
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Advanced generics & constraints</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Utility types deep dive</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Conditional & mapped types</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>Declaration files (.d.ts)</li>
+              <li class="roadmap__topic"><span class="roadmap__topic-dot"></span>TypeScript with APIs</li>
+            </ul>
+            <a href="pages/lessons-overview.html#advanced" class="roadmap__cta">Level up →</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-card__glow"></div>
+          <h2 class="cta-card__title">Ready to become a TypeScript expert?</h2>
+          <p class="cta-card__text">Join thousands of developers who've leveled up their skills. Start with Lesson 1 — it's completely free.</p>
+          <a href="pages/lessons-overview.html" class="btn btn--primary btn--lg">
+            Begin Your Journey
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <span class="nav__logo-icon">TS</span>
+          <span class="footer__brand-name">TypeScript Mastery</span>
+        </div>
+        <div class="footer__links">
+          <a href="index.html" class="footer__link">Home</a>
+          <a href="pages/lessons-overview.html" class="footer__link">Lessons</a>
+          <a href="pages/playground.html" class="footer__link">Playground</a>
+          <a href="pages/about.html" class="footer__link">About</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>Built with ❤️ to help developers master TypeScript — free, forever.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

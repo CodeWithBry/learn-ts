@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — TypeScript Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/theme.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav">
+    <div class="nav__container">
+      <a href="../index.html" class="nav__logo">
+        <span class="nav__logo-icon">TS</span>
+        <span class="nav__logo-text">Mastery</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="../index.html" class="nav__link">Home</a>
+        <a href="lessons-overview.html" class="nav__link">Lessons</a>
+        <a href="playground.html" class="nav__link">Playground</a>
+        <a href="about.html" class="nav__link nav__link--active">About</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="btn-icon" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="btn-icon nav__hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="about-hero" style="margin-top: var(--nav-height);">
+      <div class="container">
+        <span class="section__label">About this platform</span>
+        <h1 style="font-size: var(--text-5xl); font-weight: 800; margin: var(--space-4) 0; letter-spacing: -0.02em;">
+          TypeScript Mastery
+        </h1>
+        <p style="font-size: var(--text-xl); color: var(--color-text-muted); max-width: 560px; margin: 0 auto;">
+          A free, open, and comprehensive resource to help developers at every level master TypeScript.
+        </p>
+      </div>
+    </section>
+
+    <!-- Content -->
+    <div class="about-content">
+
+      <h2>Our Mission</h2>
+      <p>TypeScript has become the industry standard for building scalable, maintainable JavaScript applications — yet high-quality, free learning resources remain scattered and incomplete. TypeScript Mastery exists to change that.</p>
+      <p>We believe that deep technical education should be freely accessible to everyone, regardless of background or budget. This platform is built by developers, for developers, with one goal: to take you from your first <code style="background: var(--color-accent-dim); color: var(--color-accent-light); padding: 2px 6px; border-radius: 4px; font-size: 0.875em;">string</code> annotation to production-ready TypeScript patterns.</p>
+
+      <h2>Why TypeScript Matters</h2>
+      <p>Modern software is built in teams, maintained for years, and expected to evolve gracefully. TypeScript is the tool that makes this possible at scale. Here's why it matters:</p>
+      <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.75rem; margin: 1rem 0 1.5rem;">
+        <li style="display: flex; gap: 0.75rem; align-items: flex-start; color: var(--color-text-muted);">
+          <span style="color: var(--color-accent-light); font-weight: 700; flex-shrink: 0;">→</span>
+          <span><strong style="color: var(--color-text);">Catch bugs before runtime.</strong> Type errors surface in your editor during development, not in production where they cost real money and user trust.</span>
+        </li>
+        <li style="display: flex; gap: 0.75rem; align-items: flex-start; color: var(--color-text-muted);">
+          <span style="color: var(--color-accent-light); font-weight: 700; flex-shrink: 0;">→</span>
+          <span><strong style="color: var(--color-text);">Code becomes self-documenting.</strong> Types tell the story of your data — what a function expects, what it returns, what states are possible.</span>
+        </li>
+        <li style="display: flex; gap: 0.75rem; align-items: flex-start; color: var(--color-text-muted);">
+          <span style="color: var(--color-accent-light); font-weight: 700; flex-shrink: 0;">→</span>
+          <span><strong style="color: var(--color-text);">Refactoring becomes safe.</strong> When you change a function signature, the type checker immediately shows you every caller that needs updating.</span>
+        </li>
+        <li style="display: flex; gap: 0.75rem; align-items: flex-start; color: var(--color-text-muted);">
+          <span style="color: var(--color-accent-light); font-weight: 700; flex-shrink: 0;">→</span>
+          <span><strong style="color: var(--color-text);">Industry demand is high.</strong> Most job descriptions for senior JavaScript roles now list TypeScript as required or strongly preferred.</span>
+        </li>
+      </ul>
+
+      <h2>What You'll Learn</h2>
+      <p>The curriculum is organized into three progressively deeper levels:</p>
+
+      <div style="display: grid; gap: 1rem; margin: 1.5rem 0;">
+        <div style="background: var(--color-bg-card); border: 1px solid var(--color-border); border-left: 3px solid var(--color-beginner); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem;">
+          <p style="font-weight: 700; color: var(--color-beginner); font-family: var(--font-mono); font-size: 0.875rem; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.08em;">Beginner</p>
+          <p style="margin: 0; color: var(--color-text-muted); font-size: 0.9375rem;">Core types, functions, interfaces, and the fundamental mental model. You'll go from "What is TypeScript?" to writing type-safe code confidently.</p>
+        </div>
+        <div style="background: var(--color-bg-card); border: 1px solid var(--color-border); border-left: 3px solid var(--color-intermediate); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem;">
+          <p style="font-weight: 700; color: var(--color-intermediate); font-family: var(--font-mono); font-size: 0.875rem; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.08em;">Intermediate</p>
+          <p style="margin: 0; color: var(--color-text-muted); font-size: 0.9375rem;">Generics, union & intersection types, type narrowing, enums, and modules. You'll learn to model complex domains with precision.</p>
+        </div>
+        <div style="background: var(--color-bg-card); border: 1px solid var(--color-border); border-left: 3px solid var(--color-advanced); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem;">
+          <p style="font-weight: 700; color: var(--color-advanced); font-family: var(--font-mono); font-size: 0.875rem; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.08em;">Advanced</p>
+          <p style="margin: 0; color: var(--color-text-muted); font-size: 0.9375rem;">Conditional types, mapped types, utility types, declaration files, and production API patterns. Expert-level TypeScript.</p>
+        </div>
+      </div>
+
+      <h2>Built With</h2>
+      <p>This platform is intentionally built with zero frameworks — just HTML, CSS, and vanilla JavaScript. This was a deliberate choice to demonstrate that you don't need a heavy stack to build a polished, professional web product.</p>
+      <div class="about-stack">
+        <span class="about-tag">HTML5</span>
+        <span class="about-tag">CSS3 (Custom Properties)</span>
+        <span class="about-tag">Vanilla JavaScript</span>
+        <span class="about-tag">JetBrains Mono</span>
+        <span class="about-tag">Syne Display Font</span>
+        <span class="about-tag">localStorage API</span>
+        <span class="about-tag">No build step</span>
+        <span class="about-tag">No dependencies</span>
+      </div>
+
+      <h2>Features</h2>
+      <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; margin: 1rem 0;">
+        <li style="color: var(--color-text-muted); display: flex; gap: 0.5rem;"><span style="color: var(--color-beginner);">✓</span> 17 in-depth lessons across 3 levels</li>
+        <li style="color: var(--color-text-muted); display: flex; gap: 0.5rem;"><span style="color: var(--color-beginner);">✓</span> Custom syntax highlighter (no external libraries)</li>
+        <li style="color: var(--color-text-muted); display: flex; gap: 0.5rem;"><span style="color: var(--color-beginner);">✓</span> Interactive code playground with 8 examples</li>
+        <li style="color: var(--color-text-muted); display: flex; gap: 0.5rem;"><span style="color: var(--color-beginner);">✓</span> Progress tracking with localStorage</li>
+        <li style="color: var(--color-text-muted); display: flex; gap: 0.5rem;"><span style="color: var(--color-beginner);">✓</span> Dark / light mode toggle</li>
+        <li style="color: var(--color-text-muted); display: flex; gap: 0.5rem;"><span style="color: var(--color-beginner);">✓</span> Copy-to-clipboard on all code snippets</li>
+        <li style="color: var(--color-text-muted); display: flex; gap: 0.5rem;"><span style="color: var(--color-beginner);">✓</span> Collapsible sidebar sections</li>
+        <li style="color: var(--color-text-muted); display: flex; gap: 0.5rem;"><span style="color: var(--color-beginner);">✓</span> Fully responsive (mobile-friendly)</li>
+        <li style="color: var(--color-text-muted); display: flex; gap: 0.5rem;"><span style="color: var(--color-beginner);">✓</span> Keyboard shortcut: Ctrl+Enter to run code</li>
+      </ul>
+
+      <div style="margin-top: var(--space-12); padding: var(--space-6); background: var(--color-bg-card); border: 1px solid var(--color-code-border); border-radius: var(--radius-xl); text-align: center;">
+        <p style="font-size: var(--text-lg); font-weight: 600; color: var(--color-text); margin-bottom: var(--space-4);">Ready to start your TypeScript journey?</p>
+        <a href="lessons.html" class="btn btn--primary">
+          Go to Lessons
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <span class="nav__logo-icon">TS</span>
+          <span class="footer__brand-name">TypeScript Mastery</span>
+        </div>
+        <div class="footer__links">
+          <a href="../index.html" class="footer__link">Home</a>
+          <a href="lessons.html" class="footer__link">Lessons</a>
+          <a href="playground.html" class="footer__link">Playground</a>
+          <a href="about.html" class="footer__link">About</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>Built with ❤️ to help developers master TypeScript — free, forever.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/theme.js"></script>
+  <script src="../js/nav.js"></script>
+</body>
+</html>

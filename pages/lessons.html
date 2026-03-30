@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lessons — TypeScript Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/theme.css" />
+  <style>
+    /* Lesson page specific overrides */
+    body {
+      overflow-x: hidden;
+    }
+
+    .lesson-layout {
+      display: grid;
+      grid-template-columns: var(--sidebar-width) 1fr;
+      min-height: calc(100vh - var(--nav-height));
+      margin-top: var(--nav-height);
+    }
+
+    .lesson-content-wrapper {
+      overflow-y: auto;
+      padding: var(--space-10) var(--space-8) var(--space-16);
+    }
+
+    .lesson-article > h1:first-child {
+      margin-top: 0;
+    }
+
+    .lesson-complete-bar {
+      margin-top: var(--space-8);
+      padding-top: var(--space-6);
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    @media (max-width: 768px) {
+      .lesson-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .lesson-content-wrapper {
+        padding: var(--space-6) var(--space-4) var(--space-10);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav">
+    <div class="nav__container">
+      <a href="../index.html" class="nav__logo">
+        <span class="nav__logo-icon">TS</span>
+        <span class="nav__logo-text">Mastery</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="../index.html" class="nav__link">Home</a>
+        <a href="lessons-overview.html" class="nav__link">Lessons</a>
+        <a href="playground.html" class="nav__link">Playground</a>
+        <a href="about.html" class="nav__link">About</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="btn-icon" id="themeToggle" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="btn-icon nav__hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- LESSON LAYOUT -->
+  <div class="lesson-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="lesson-sidebar" id="lessonSidebar" aria-label="Lesson navigation">
+      <!-- Rendered by lessons.js -->
+      <div style="padding: 1.5rem; color: var(--color-text-subtle); font-size: 0.875rem;">Loading lessons…</div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="lesson-content-wrapper">
+      <div id="lessonContent">
+        <!-- Rendered by lessons.js -->
+        <div style="display:flex; align-items:center; justify-content:center; height:60vh; color:var(--color-text-subtle);">
+          Loading…
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="../js/theme.js"></script>
+  <script src="../js/nav.js"></script>
+  <script src="../js/highlight.js"></script>
+  <script src="../js/progress.js"></script>
+  <script src="../js/lessons.js"></script>
+</body>
+</html>

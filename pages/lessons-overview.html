@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Lessons — TypeScript Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/theme.css" />
+  <link rel="stylesheet" href="../css/lessons-overview.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav">
+    <div class="nav__container">
+      <a href="../index.html" class="nav__logo">
+        <span class="nav__logo-icon">TS</span>
+        <span class="nav__logo-text">Mastery</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="../index.html" class="nav__link">Home</a>
+        <a href="lessons-overview.html" class="nav__link nav__link--active">Lessons</a>
+        <a href="playground.html" class="nav__link">Playground</a>
+        <a href="about.html" class="nav__link">About</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="btn-icon" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="btn-icon nav__hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="lessons-page">
+
+    <!-- Hero -->
+    <section class="lessons-hero">
+      <div class="container">
+        <span class="lessons-hero__eyebrow">Full Curriculum</span>
+        <h1 class="lessons-hero__title">All Lessons</h1>
+        <p class="lessons-hero__subtitle">
+          A structured path from your first type annotation to advanced production patterns.
+          Work at your own pace — your progress is saved automatically.
+        </p>
+        <div class="lessons-hero__stats" id="heroStats">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Progress strip -->
+    <div class="page-progress-strip">
+      <div class="container">
+        <div class="page-progress-strip__inner">
+          <span class="page-progress-strip__text" id="progressText">0 / 17 completed</span>
+          <div class="page-progress-strip__bar">
+            <div class="page-progress-strip__fill" id="progressFill" style="width: 0%"></div>
+          </div>
+          <button class="page-progress-strip__reset" id="resetProgressBtn" title="Reset all progress">
+            Reset progress
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lesson Grid -->
+    <div class="lessons-body">
+      <div class="container" id="lessonsContainer">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <span class="nav__logo-icon">TS</span>
+          <span class="footer__brand-name">TypeScript Mastery</span>
+        </div>
+        <div class="footer__links">
+          <a href="../index.html" class="footer__link">Home</a>
+          <a href="lessons-overview.html" class="footer__link">Lessons</a>
+          <a href="playground.html" class="footer__link">Playground</a>
+          <a href="about.html" class="footer__link">About</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>Built with ❤️ to help developers master TypeScript — free, forever.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/theme.js"></script>
+  <script src="../js/nav.js"></script>
+  <script src="../js/progress.js"></script>
+  <script src="../js/lessons-overview.js"></script>
+</body>
+</html>
